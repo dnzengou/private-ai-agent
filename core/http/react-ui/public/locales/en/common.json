@@ -214,5 +214,30 @@
     "empty": "Nothing to choose yet",
     "noMatch": "No matches",
     "clear": "Clear"
+  },
+  "onboarding": {
+    "title": "Welcome to LocalAI",
+    "hello": "Welcome",
+    "helloName": "Hello, {{name}}",
+    "lead": "Three short steps to get real value on your own hardware. Close this to explore on your own — or let the assistant walk you through it.",
+    "stepsLabel": "Getting started",
+    "step1": {
+      "title": "Install a model",
+      "body": "Pick a small open model from the gallery. It runs on your own hardware — no API key, no tokens billed.",
+      "action": "Open the gallery"
+    },
+    "step2": {
+      "title": "Start a chat",
+      "body": "Chat with any installed model. Attach files, mount MCP tools, and keep conversations in a project.",
+      "action": "Open chats"
+    },
+    "step3": {
+      "title": "Add skills and add-ons",
+      "body": "Admin-installed add-ons give the assistant Office, Sandbox, Tables and more. Skills are reusable prompt + tool bundles.",
+      "action": "Browse add-ons"
+    },
+    "dismiss": "I'll explore on my own",
+    "ask": "Let the assistant guide me",
+    "assistantSeed": "Walk me through setting up LocalAI step by step: pick a first model, show me how to chat with it, and point me at the three add-ons that matter most."
   }
 }
