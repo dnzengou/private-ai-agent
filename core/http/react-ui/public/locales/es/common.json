@@ -213,5 +213,30 @@
     "empty": "Todavía no hay nada que elegir",
     "noMatch": "Sin coincidencias",
     "clear": "Borrar"
+  },
+  "onboarding": {
+    "title": "Bienvenido a LocalAI",
+    "hello": "Bienvenido",
+    "helloName": "Hola, {{name}}",
+    "lead": "Tres pasos cortos para sacarle partido a tu hardware. Cierra esta ventana para explorar por tu cuenta — o deja que el asistente te guíe.",
+    "stepsLabel": "Primeros pasos",
+    "step1": {
+      "title": "Instalar un modelo",
+      "body": "Elige un modelo abierto pequeño en la galería. Se ejecuta en tu propio hardware — sin clave de API, sin tokens facturados.",
+      "action": "Abrir la galería"
+    },
+    "step2": {
+      "title": "Iniciar una conversación",
+      "body": "Chatea con cualquier modelo instalado. Adjunta archivos, monta herramientas MCP y organiza las conversaciones en un proyecto.",
+      "action": "Abrir conversaciones"
+    },
+    "step3": {
+      "title": "Añadir skills y complementos",
+      "body": "Los complementos instalados por el administrador le dan al asistente Office, Sandbox, Tables y más. Las skills son paquetes reutilizables de prompt y herramientas.",
+      "action": "Explorar complementos"
+    },
+    "dismiss": "Explorar por mi cuenta",
+    "ask": "Que el asistente me guíe",
+    "assistantSeed": "Guíame paso a paso para configurar LocalAI: elegir un primer modelo, mostrarme cómo chatear con él y señalarme los tres complementos más útiles."
   }
 }
